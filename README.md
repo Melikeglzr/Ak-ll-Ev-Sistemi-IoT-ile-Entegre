@@ -1,0 +1,1 @@
+# Ak-ll-Ev-Sistemi-IoT-ile-Entegre
